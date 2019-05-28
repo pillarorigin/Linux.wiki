@@ -93,11 +93,11 @@ FSSTND(LINUX FILE System Standard)
 출처: https://devanix.tistory.com/95 [┗System∑Sec†ion┛]
 
 ### 2. mount 
-# 명령어 space 서브명령어(-option or -parameter)
+#명령어 space 서브명령어(-option or -parameter)
 
-# mount
+#mount
 마지막 line /run/user/0/gvfs~ 경로가 디스크에 ubuntu넣어줌
-# mount
+#mount
 sr0~
 
 
