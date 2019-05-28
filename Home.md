@@ -90,7 +90,6 @@ FSSTND(LINUX FILE System Standard)
 /root 
 - 슈퍼유저(root) 사용자의 홈 디렉토리. 
 - / 와 /root 디렉토리는 부르는 이름은 같지만 서로 다름.
-출처: https://devanix.tistory.com/95 [┗System∑Sec†ion┛]
 
 ### 2. mount 
 #명령어 space 서브명령어(-option or -parameter)
